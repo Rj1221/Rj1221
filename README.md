@@ -2,14 +2,11 @@
 
 # Raj Singh
 
-**Staff Engineer · Node.js · TypeScript · GraphQL · React**
+**Full Stack Developer · Node.js · TypeScript · GraphQL · React**
 
-Building enterprise rewards & recognition infrastructure at [Xoxoday](https://xoxoday.com)
+Building multi-tenant rewards & recognition at [Xoxoday](https://xoxoday.com) — Plum and Giift.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raj-8700b5214/)
-[![npm](https://img.shields.io/badge/npm-raj--singh--giift-CB3837?style=flat&logo=npm&logoColor=white)](https://www.npmjs.com/~raj-singh-giift)
-[![Email](https://img.shields.io/badge/rj6207491172%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:rj6207491172@gmail.com)
-[![Work Account](https://img.shields.io/badge/Work%20GitHub-raj--singh--giift-181717?style=flat&logo=github&logoColor=white)](https://github.com/raj-singh-giift)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://rajsingh-dev.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raj-8700b5214/) [![npm](https://img.shields.io/badge/npm-rj1221-CB3837?style=flat&logo=npm&logoColor=white)](https://www.npmjs.com/~rj1221) [![Email](https://img.shields.io/badge/rj6207491172%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:rj6207491172@gmail.com) [![Work Account](https://img.shields.io/badge/Work%20GitHub-raj--singh--giift-181717?style=flat&logo=github&logoColor=white)](https://github.com/raj-singh-giift)
 
 </div>
 
@@ -17,9 +14,9 @@ Building enterprise rewards & recognition infrastructure at [Xoxoday](https://xo
 
 ## What I build
 
-- **Platform:** Multi-tenant rewards & recognition SaaS serving enterprise clients globally
-- **Scale:** High-throughput microservices — voucher issuance, billing, payments, SSO
-- **Open source:** Developer tooling that catches real production failures before they happen
+- **Platform:** Multi-tenant rewards, gift-card, and storefront systems used by enterprise clients
+- **Backend:** Node.js / TypeScript microservices, GraphQL, MySQL, Redis, Kubernetes
+- **Open source:** Tools for config safety, webhook debugging, and shareable PR cards
 
 ---
 
@@ -48,44 +45,47 @@ Building enterprise rewards & recognition infrastructure at [Xoxoday](https://xo
 
 **Infra**\
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
 
 ---
 
 ## Featured projects
 
-### [config-sentinel](https://github.com/raj-singh-giift/config-sentinel) &nbsp; [![npm](https://img.shields.io/npm/v/config-sentinel?style=flat)](https://www.npmjs.com/package/config-sentinel) [![npm downloads](https://img.shields.io/npm/dm/config-sentinel?style=flat&color=brightgreen)](https://www.npmjs.com/package/config-sentinel)
+### [config-sentinel](https://github.com/raj-singh-giift/config-sentinel) &nbsp; [![npm](https://img.shields.io/npm/v/config-sentinel?style=flat)](https://www.npmjs.com/package/config-sentinel) [![npm downloads](https://img.shields.io/npm/dm/config-sentinel?style=flat&color=brightgreen)](https://www.npmjs.com/package/config-sentinel) [![CI](https://github.com/raj-singh-giift/config-sentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/raj-singh-giift/config-sentinel/actions/workflows/ci.yml)
 
 Catch missing `process.env` keys **before they reach production** — static AST analysis for Node.js.
 
 ```bash
-npx config-sentinel ./src
+npx config-sentinel check
 ```
 
-### [MongooseCheatsheet](https://github.com/Rj1221/MongooseCheatsheet) &nbsp; ![stars](https://img.shields.io/github/stars/Rj1221/MongooseCheatsheet?style=flat) ![forks](https://img.shields.io/github/forks/Rj1221/MongooseCheatsheet?style=flat)
+### [hookdrop](https://github.com/Rj1221/hookdrop) &nbsp; [![Live](https://img.shields.io/badge/Live-hookdrop-000000?style=flat&logo=vercel&logoColor=white)](https://hookdrop-chi.vercel.app/)
 
-Comprehensive Mongoose cheat sheet — essential commands and examples for MongoDB in Node.js.
+Webhook inspector for local dev — receive, inspect, replay, and transform webhooks in real time.
 
-### [Portfolio](https://raj-portfolio.netlify.app) &nbsp; ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+### [diffcard](https://github.com/Rj1221/diffcard) &nbsp; [![Live](https://img.shields.io/badge/Live-diffcard-000000?style=flat&logo=vercel&logoColor=white)](https://diffcard.vercel.app/)
 
-Personal portfolio built with React.
+Turn any GitHub PR into a shareable social card — downloadable PNG with diff stats, author, and badge.
+
+### [Portfolio](https://rajsingh-dev.vercel.app/) &nbsp; ![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)
+
+Current work, projects, and experience.
+
+Also: [MongooseCheatsheet](https://github.com/Rj1221/MongooseCheatsheet) ![stars](https://img.shields.io/github/stars/Rj1221/MongooseCheatsheet?style=flat) ![forks](https://img.shields.io/github/forks/Rj1221/MongooseCheatsheet?style=flat) — Mongoose commands and examples for MongoDB in Node.js.
 
 ---
 
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Rj1221&theme=flat&no-frame=true&row=1&margin-w=20&no-bg=true" alt="Trophies" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rj1221&theme=default&hide_border=true" alt="Streak Stats" />
+  <img src="https://streak-stats.demolab.com/?user=Rj1221&hide_border=true" alt="GitHub streak stats" />
 </p>
 
 ---
 
 <div align="center">
 
-💼 Work & OSS activity → [github.com/raj-singh-giift](https://github.com/raj-singh-giift)
+Work & OSS activity → [github.com/raj-singh-giift](https://github.com/raj-singh-giift)
 
 </div>
